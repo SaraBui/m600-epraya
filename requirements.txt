@@ -1,0 +1,6 @@
+epraya==0.1.51.1
+notebook
+numpy
+scipy
+matplotlib
+joblib
